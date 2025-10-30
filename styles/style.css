@@ -1,0 +1,25 @@
+body{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100vh;
+}
+
+.images{
+  height: 20vh;
+}
+img{
+  height: 100%;
+  width: 24%;
+}
+.show{
+  border: 2px solid #000;
+  height: 58vh;
+}
+.show img{
+  width: 100%;
+}
+.images img:hover{
+  opacity: .5;
+  transition: all .5s ease-in-out;
+}
